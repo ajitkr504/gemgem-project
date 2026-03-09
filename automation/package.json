@@ -1,0 +1,15 @@
+{
+  "name": "gemgem-qa-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation suite for GEMGEM staging",
+  "scripts": {
+    "test:ui": "npx playwright test tests/ui/ --reporter=html",
+    "test:api": "npx playwright test tests/api/ --reporter=html",
+    "test:all": "npx playwright test --reporter=html",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.4.0"
+  }
+}
